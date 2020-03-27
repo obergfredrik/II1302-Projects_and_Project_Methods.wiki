@@ -5,5 +5,5 @@ This Wiki contains the information about the developement concerning this projec
 * **Vision** (Sebastian Pazirai), [link](https://github.com/Obergfg/TheFarm/wiki/2-Vision)
 * **System Demands** (Homam Jabir), [link](https://github.com/Obergfg/TheFarm/wiki/3-System-demands)
 * **Architecture** (Sebastian Pazirai), [link](https://github.com/Obergfg/TheFarm/wiki/4-Architecture)
-* **Design-Developement-Implementation-Operation** (Fredrik Öberg), [link](https://github.com/Obergfg/TheFarm/wiki/5-Design-and-developement)
+* **Design-Developement-Implementation-Operation** (Sebastian Pazirai), [link](https://github.com/Obergfg/TheFarm/wiki/5-Design-and-developement)
 * **Testing** (Fredrik Öberg), [link](https://github.com/Obergfg/TheFarm/wiki/6-Testing)
