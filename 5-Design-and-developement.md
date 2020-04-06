@@ -10,4 +10,4 @@ Here is a description of the code and codemodules of the project
 
 ## Documents
 **Tool guide**, [link](https://docs.google.com/document/d/1aLEZWerpXjukUqg_c8Q4pE00ptXtl2JQJIhJxq4i6Ag/edit)\
-**All models and their purposes**, [link](https://docs.google.com/document/d/1lMFCDsmVQiBH06mlzqTt-BYYOndNtA6fagDGZrth2DU/edit#heading=h.s1ni3rv1ezin)\
+**All models and their purposes**, [link](https://docs.google.com/document/d/1lMFCDsmVQiBH06mlzqTt-BYYOndNtA6fagDGZrth2DU/edit#heading=h.s1ni3rv1ezin)
