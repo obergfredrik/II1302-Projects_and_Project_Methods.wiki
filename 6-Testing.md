@@ -8,3 +8,7 @@ This document contains information about the test strategy set by the project gr
 ## Test Cases
 
 These documents are representation of artifacts created before or during the testing of projects software
+
+### System Testing
+
+### Integration Testing
