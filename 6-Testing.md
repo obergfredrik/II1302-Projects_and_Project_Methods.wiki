@@ -12,3 +12,4 @@ These documents are representation of artifacts created before or during the tes
 ### System Testing
 
 ### Integration Testing
+**Start Page Test Case**, [link](https://docs.google.com/document/d/1l3lXIjwyjaKI5klmE9W_KbQh7gTrKrdHXQOC9mFwcgk/edit#)
