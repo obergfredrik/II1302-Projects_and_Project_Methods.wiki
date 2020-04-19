@@ -3,7 +3,7 @@
 
 This document contains information about the test strategy set by the project group.
 
- **Test Strategy**, [link](https://drive.google.com/drive/folders/1e_Nstt8hj1BW7orlDECidaJL8tF9Jv4y)
+ **Test Strategy**, [link](https://docs.google.com/document/d/1RIbI4u_hNnkQEH6BoUnKU6Pga3ML36HU/)
 
 ## Test Cases
 
