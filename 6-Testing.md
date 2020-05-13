@@ -14,3 +14,5 @@ These documents are representation of artifacts created before or during the tes
 ### Integration Testing
 
 **Light Data Transfer Test Case**, [link](https://docs.google.com/document/d/1u4hlfPup7LjZvjGjxbJbLukhQ3KxPu1m/edit#heading=h.1ksv4uv)
+
+**Moisture Data Transfer Test Case**, [link](https://docs.google.com/document/d/1odXoOIb8Mj1wdq80fjPc-TF7h1epMUD4qGt7u-Iuh3w/edit)
