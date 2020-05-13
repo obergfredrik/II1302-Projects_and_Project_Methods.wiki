@@ -1,5 +1,5 @@
 # System demands
-This document describes an overview of the solution context, scope, and high level functional capabilities for The Farm project
+These documents describes an overview of the solution context, scope, and high level functional capabilities for The Farm project
 
 * **Use Case Model Main**, [link](https://docs.google.com/document/d/1Bea6vgKKMuqUEmwZTs9mzxU5rpAcpcXkL3t9b1k7fWk/edit)
 
